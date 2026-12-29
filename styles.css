@@ -14,7 +14,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: 6rem; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 8rem; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
 h1, h2, h3 { font-family: var(--head); font-weight: 700; line-height: 1.1; text-wrap: balance; margin: 0; }
 p, ul, ol { margin: 0; }
@@ -28,7 +28,6 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 .bar { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
 .brand { color: #fff; text-decoration: none; font: 700 1.25rem/1.1 var(--head); padding: 0.4rem 0; display: flex; align-items: center; gap: 0.7rem; }
 .brand img { width: auto; height: 56px; }
-.nav-wide { display: none; }
 .site-head nav a { color: #fff; text-decoration: none; font-weight: 600; }
 .site-head nav a:hover, .site-head nav a[aria-current] { color: var(--gold); }
 .menu { flex: none; margin: 0.6rem 0; }
@@ -37,14 +36,26 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 .menu summary::-webkit-details-marker { display: none; }
 .menu[open] { flex: 1 0 100%; padding-bottom: 1rem; }
 .menu[open] summary { width: max-content; margin-left: auto; }
-.menu nav { display: grid; margin-top: 0.75rem; max-height: calc(100vh - 9rem); overflow-y: auto; }
+.menu nav { display: grid; margin-top: 0.75rem; max-height: calc(100vh - 12rem); overflow-y: auto; }
 .menu nav a { padding: 0.8rem 0; border-top: 1px solid rgb(255 255 255 / 0.22); }
+.menu nav b { display: inline-block; width: 1.9rem; color: var(--gold); }
+/* The scoreboard: nine pages, nine innings */
+.innings { flex: 1 0 100%; display: grid; grid-template-columns: repeat(9, 1fr); margin: 0 calc(var(--gutter) * -1); border-top: 1px solid rgb(255 255 255 / 0.25); background: var(--green-deep); }
+.innings a { text-align: center; padding: 0.4rem 0; border-left: 1px solid rgb(255 255 255 / 0.18); }
+.innings a:first-child { border-left: 0; }
+.innings b { font: 700 1.35rem/1.35 var(--head); }
+.innings span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.site-head .innings a:hover { background: var(--green); }
+.site-head .innings a[aria-current] { background: var(--gold); color: var(--green-deep); }
 @media (min-width: 1080px) {
   .menu { display: none; }
-  .nav-wide { display: flex; gap: 1.35rem; font-size: 0.95rem; }
-  .nav-wide a { padding: 1.4rem 0; white-space: nowrap; }
+  .bar { flex-wrap: nowrap; gap: 2rem; }
+  .brand { flex: none; }
+  .innings { flex: 0 1 820px; margin: 0; border: 0; align-self: stretch; border-inline: 1px solid rgb(255 255 255 / 0.18); }
+  .innings a { display: flex; flex-direction: column; justify-content: center; }
+  .innings b { font-size: 1.7rem; line-height: 1.1; }
+  .innings span { position: static; width: auto; height: auto; clip-path: none; font-size: 0.8rem; line-height: 1.4; white-space: nowrap; }
 }
-
 @media (max-width: 479px) { .brand { font-size: 1.1rem; gap: 0.6rem; max-width: calc(100% - 100px); } .brand img { height: 46px; } .menu summary { padding: 0.55rem 0.8rem; } }
 
 /* Photo and headline at the top of every page. Photo sits above the text on phones. */
@@ -65,7 +76,36 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 }
 
 /* Home */
-.tiles-head { max-width: 1280px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.25rem) var(--gutter) 1.1rem; color: var(--green); font-size: clamp(1.6rem, 4vw, 2.3rem); }
+.tiles-head { max-width: 1280px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) var(--gutter) 1.25rem; }
+.tiles-head h2, .reel-wrap h2 { color: var(--green); font-size: clamp(1.8rem, 5vw, 3rem); letter-spacing: -0.01em; }
+.tiles-head p { margin-top: 0.4rem; color: var(--muted); font-size: 1.125rem; }
+.plate { position: absolute; top: 0; right: 0; width: 1.75em; text-align: center; background: var(--green-deep); color: #fff; font: 700 clamp(1.5rem, 5vw, 2.3rem)/1.5 var(--head); transition: background 0.2s, color 0.2s; }
+.tile:hover .plate, .tile:focus-visible .plate { background: var(--gold); color: var(--green-deep); }
+
+/* Student union: the photo opens to full screen as you scroll */
+.scene { background: var(--green-deep); color: #fff; }
+.scene-pin { position: relative; display: flex; align-items: flex-end; height: 88vh; height: 88svh; min-height: 480px; overflow: hidden; }
+.scene-photo { position: absolute; inset: 0; background-size: cover; background-position: 52% 50%; }
+.scene-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 38%, rgb(0 58 43 / 0.82) 68%, var(--green-deep) 94%); }
+.scene-text { position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 2rem var(--gutter) clamp(2rem, 5vw, 3.5rem); }
+.scene-text h2 { font-size: clamp(2.8rem, 8vw, 6.5rem); line-height: 0.95; letter-spacing: -0.025em; color: var(--gold); }
+.scene-text p { margin-top: 1rem; max-width: 44ch; font-size: clamp(1.1rem, 1.6vw, 1.3rem); }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scene { height: 190vh; view-timeline: --scene block; }
+    .scene-pin { position: sticky; top: 0; height: 100vh; height: 100svh; }
+    .scene-photo { animation: open linear both; animation-timeline: --scene; animation-range: entry 40% contain 70%; }
+    @keyframes open { from { clip-path: inset(16% 16% 40% 16%); transform: scale(1.18); } to { clip-path: inset(0); transform: none; } }
+  }
+}
+
+/* Swipeable campus photos */
+.reel-wrap { padding: clamp(2.25rem, 6vw, 4.5rem) 0; }
+.reel-wrap h2 { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter) 1.1rem; }
+.reel { display: flex; gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: max(var(--gutter), calc((100vw - 1280px) / 2 + var(--gutter))); padding: 0 var(--gutter) 1rem max(var(--gutter), calc((100vw - 1280px) / 2 + var(--gutter))); scrollbar-color: var(--green) var(--line); }
+.reel figure { flex: 0 0 min(82vw, 620px); scroll-snap-align: start; }
+.reel .photo { aspect-ratio: 3 / 2; }
+.reel figcaption { font-weight: 600; color: var(--ink); }
 .join { background: var(--gold); color: var(--green-deep); }
 .join > div { max-width: 1280px; margin: 0 auto; padding: clamp(2.25rem, 6vw, 4rem) var(--gutter); }
 .join img { display: block; width: auto; height: 340px; margin: 1.75rem auto 0; }
@@ -162,6 +202,7 @@ figcaption { color: var(--muted); font-size: 0.95rem; margin-top: 0.4rem; }
 .pager { display: grid; grid-template-columns: 1fr 1fr; background: var(--green); }
 .pager a { color: #fff; text-decoration: none; padding: 1.4rem var(--gutter); font: 700 clamp(1.1rem, 3.6vw, 1.6rem)/1.2 var(--head); }
 .pager a + a { text-align: right; background: var(--gold); color: var(--green-deep); }
+.pager a { display: flex; flex-direction: column; justify-content: center; }
 .pager a:hover { text-decoration: underline; }
 .pager small { display: block; font: 600 0.9rem/1.4 var(--body); }
 .site-foot { background: var(--green-deep); color: #d9e8e2; }
