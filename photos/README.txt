@@ -28,7 +28,7 @@ esports.jpg                 Esports room lit in green
 campus-aerial.jpg           Aerial view of campus with Lake Dardanelle behind it
 team-1920.jpg               Black and white photo of the 1920 football team
 coach-dawson.jpg            Portrait of Dave Dawson
-coach-miner.jpg             Portrait of Pat Miner (backdrop, cap and jersey colors edited)
+coach-miner.jpg             Portrait of Pat Miner (2023, backdrop edited)
 coach-cabranes.jpg          Portrait of Markos Cabranes
 coach-olea.jpg              Portrait of Christian Olea
 coach-jenkins.jpg           Portrait of Kirby Jenkins
