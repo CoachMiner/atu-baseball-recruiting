@@ -5,6 +5,10 @@ The "Photo needed" marker on the page is covered automatically once the file is 
 Aim for about 1600 pixels wide and under 400 KB.
 
 home-strength.jpg           Home tile: Players in the weight room
+spot-old-bank.jpg           Front of The Old Bank Sports Grill on Main Street
+spot-fat-daddys.jpg         Front of Fat Daddy’s Bar-B-Que on Denver Avenue
+spot-handlebar.jpg          Front of Handlebar on Commerce Avenue
+spot-the-pointe.jpg         The Pointe on Independence Avenue
 strength.jpg                Players training in the weight room
 
 ALREADY HERE (sources are on credits.html)

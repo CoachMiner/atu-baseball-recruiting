@@ -198,7 +198,9 @@ section > figure .photo { aspect-ratio: 3 / 2; }
 .eats > div { border-top: 5px solid var(--gold); padding-top: 0.7rem; }
 .content .eats ul, .content .chips { list-style: none; padding: 0; }
 .content .eats li + li { margin-top: 0.15rem; }
-.eats.spots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.eats.spots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.6rem 1.1rem; }
+.eats.spots > div { border: 0; padding: 0; }
+.content .spots h4 { margin: 0.7rem 0 0; }
 .content .spots p { margin: 0.2rem 0 0; }
 .content section > .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: none; }
 .content .chips li { margin: 0; padding: 0.4rem 0.8rem; background: var(--green); color: #fff; font: 700 1.2rem/1.2 var(--head); text-transform: uppercase; }
