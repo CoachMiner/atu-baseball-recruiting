@@ -213,9 +213,7 @@ tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
   .pros th + td { font-weight: 700; color: var(--green); }
   .pros th + td, .pros .yrs { text-align: right; }
 }
-.indy { display: grid; gap: 1.25rem; }
-.indy .pro { margin-top: 0; }
-@media (min-width: 700px) { .indy { grid-template-columns: minmax(240px, 420px) 1fr; gap: 2.5rem; align-items: center; } }
+.indy .photo { aspect-ratio: 4 / 5; border-bottom: 6px solid var(--gold); }
 .note { color: var(--muted); font-size: 0.95rem; }
 * + .note { margin-top: 0.85rem; }
 
