@@ -162,6 +162,16 @@ section > figure .photo { aspect-ratio: 3 / 2; }
 .row { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .gallery { gap: 0.6rem; }
 
+.content section > h3 { color: var(--green); margin: 1.9rem 0 0.7rem; }
+.content section > h2 + h3 { margin-top: 0; }
+.content h4 { margin: 0 0 0.35rem; font-size: 1rem; }
+.eats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.4rem 2rem; }
+.eats > div { border-top: 5px solid var(--gold); padding-top: 0.7rem; }
+.content .eats ul, .content .chips { list-style: none; padding: 0; }
+.content .eats li + li { margin-top: 0.15rem; }
+.content section > .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: none; }
+.content .chips li { margin: 0; padding: 0.4rem 0.8rem; background: var(--green); color: #fff; font: 700 1.2rem/1.2 var(--head); text-transform: uppercase; }
+
 /* Text still to be supplied */
 .todo { border: 2px dashed #b08d00; background: #fff9dc; padding: 1rem 1.1rem; max-width: 66ch; }
 .todo b { display: block; margin-bottom: 0.2rem; }

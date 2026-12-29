@@ -17,7 +17,7 @@ home-hitting.jpg            Home tile: Hitter at the plate
 home-pitching.jpg           Home tile: Pitcher in mid-delivery
 home-next-level.jpg         Home tile: Former player in a professional uniform
 home-academics.jpg          Home tile: Arkansas Tech campus
-home-russellville.jpg       Home tile: Lake Dardanelle or downtown Russellville
+home-russellville.jpg       Lit storefronts in downtown Russellville at night
 home-contact.jpg            Home tile: Team huddle or dugout
 union-night.jpg             Crowd outside Ferguson Student Union in the evening
 student-section.jpg         Students cheering in the stands
@@ -42,10 +42,12 @@ hitting-cages.jpg           Indoor batting cages seen through the netting
 pro-hutchison.jpg           Portrait of Daniel Hutchison
 pro-murray.jpg              Portrait of Simon Murray
 pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2021
-downtown.jpg                Main Street in downtown Russellville
-lake-dardanelle.jpg         Calm water on Lake Dardanelle
+lake-boat.jpg               Boat crossing Lake Dardanelle in golden light
 union.jpg                   Ferguson Student Union seen from the plaza
-mount-nebo.jpg              Lake Dardanelle seen from Mount Nebo State Park
+lake-sunset.jpg             Sun low over the water at Lake Dardanelle State Park
+nebo-rocks.jpg              Sunlit rocks on Mount Nebo with the lake in the distance
+cedar-falls.jpg             Cedar Falls and a rock bluff in fall color
+petit-jean.jpg              Fall leaves reflected in still water at Petit Jean State Park
 baswell-hall.jpg            Baswell Hall on the Arkansas Tech campus
 facilities.jpg              View of Baswell Field from the dugout rail
 hitting.jpg                 Wonder Boys hitter at the plate during the 2026 Fall World Series
