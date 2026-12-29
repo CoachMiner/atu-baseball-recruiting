@@ -224,6 +224,9 @@ section > figure .photo { aspect-ratio: 3 / 2; }
 .sbu td { font: 700 1.35rem/1.3 var(--head); }
 .sbu td:last-child { color: var(--green); }
 @media (min-width: 700px) { .tools { grid-template-columns: 1fr 1fr; } .tools.three { grid-template-columns: 1fr 1fr 1fr; } }
+.tools .mark { display: grid; place-items: center; height: 120px; margin: -0.7rem 0 0.9rem; background: var(--green-deep); }
+.tools .mark img { width: auto; height: auto; max-width: 72%; max-height: 66px; }
+.tools .mark .app { border-radius: 14px; }
 .tools h3 { font-size: 1.5rem; margin-bottom: 0.3rem; }
 @media (min-width: 860px) { .arms { grid-template-columns: 1fr 1fr; gap: 2.25rem 2.5rem; } }
 
@@ -279,7 +282,7 @@ tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
   .honors tr { display: grid; gap: 0.15rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
   .honors tbody th, .honors td { padding: 0; border: 0; width: auto; }
   .honors .yr { display: block; padding: 1.1rem 0 0.3rem; border-bottom: 3px solid var(--gold); }
-  .honors tbody .yr th { display: block; padding: 0; }
+  .honors tbody .yr th { display: block; padding: 0; border: 0; }
 }
 .pros { margin-top: 1.5rem; }
 .pros .yrs { white-space: nowrap; }
