@@ -1,0 +1,137 @@
+/* Arkansas Tech Baseball Recruiting
+   Colors from the ATU brand resources page: green #00533E, gold #FFCD00 */
+:root {
+  --green: #00533e;
+  --green-deep: #003a2b;
+  --gold: #ffcd00;
+  --ink: #16241f;
+  --muted: #4d5f58;
+  --line: #d3ddd8;
+  --paper: #ffffff;
+  --head: "Zilla Slab", Rockwell, Georgia, serif;
+  --body: "Libre Franklin", "Segoe UI", Arial, sans-serif;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
+h1, h2, h3 { font-family: var(--head); font-weight: 700; line-height: 1.1; text-wrap: balance; margin: 0; }
+p, ul, ol { margin: 0; }
+a { color: var(--green); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; box-shadow: 0 0 0 6px var(--green-deep); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 9; background: #fff; padding: 0.75rem 1rem; }
+
+/* Header */
+.site-head { background: var(--green); color: #fff; border-bottom: 5px solid var(--gold); }
+.bar { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.brand { color: #fff; text-decoration: none; font: 700 1.25rem/1.1 var(--head); padding: 1rem 0; }
+.nav-wide { display: none; }
+.site-head nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.site-head nav a:hover, .site-head nav a[aria-current] { color: var(--gold); }
+.menu { flex: none; margin: 0.6rem 0; }
+.menu summary { list-style: none; cursor: pointer; font-weight: 700; padding: 0.65rem 1rem; border: 2px solid var(--gold); border-radius: 4px; color: var(--gold); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu[open] { flex: 1 0 100%; padding-bottom: 1rem; }
+.menu[open] summary { width: max-content; margin-left: auto; }
+.menu nav { display: grid; margin-top: 0.75rem; }
+.menu nav a { padding: 0.8rem 0; border-top: 1px solid rgb(255 255 255 / 0.22); }
+@media (min-width: 1080px) {
+  .menu { display: none; }
+  .nav-wide { display: flex; gap: 1.35rem; font-size: 0.95rem; }
+  .nav-wide a { padding: 1.4rem 0; white-space: nowrap; }
+}
+
+/* Home */
+.welcome { max-width: 1280px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.75rem) var(--gutter) clamp(1.5rem, 3vw, 2.25rem); }
+.welcome h1 { color: var(--green); font-size: clamp(2.3rem, 7vw, 4.5rem); letter-spacing: -0.015em; }
+.welcome p { margin-top: 0.85rem; max-width: 58ch; font-size: 1.125rem; color: var(--muted); }
+.tiles { list-style: none; padding: 0 var(--gutter) clamp(2.5rem, 6vw, 5rem); max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.tiles li:first-child { grid-column: 1 / -1; }
+.tile { display: block; position: relative; color: #fff; text-decoration: none; overflow: hidden; }
+.tile .photo { aspect-ratio: 1; }
+.tiles li:first-child .photo { aspect-ratio: 16 / 9; }
+.tile .shot { transition: transform 0.4s ease; }
+.tile:hover .shot { transform: scale(1.04); }
+.tile-name { position: absolute; inset: auto 0 0; padding: 3rem 0.85rem 0.85rem; font: 700 clamp(1.15rem, 4.6vw, 1.7rem)/1.1 var(--head); background: linear-gradient(transparent, rgb(0 35 26 / 0.92)); }
+.tile::after { content: ""; position: absolute; inset: auto 0 0; height: 6px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease; }
+.tile:hover::after, .tile:focus-visible::after { transform: scaleX(1); }
+@media (min-width: 760px) {
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .tiles li:first-child { grid-column: auto; }
+  .tile .photo, .tiles li:first-child .photo { aspect-ratio: 4 / 3; }
+  .tile-name { padding: 4rem 1.15rem 1.15rem; }
+}
+
+/* Photos. The .shot layer sits on top of the placeholder note,
+   so the note disappears once the photo file exists. */
+.photo { position: relative; display: block; overflow: hidden; margin: 0; aspect-ratio: 3 / 2; color: #fff;
+  background: repeating-linear-gradient(135deg, var(--green) 0 22px, #034c3a 22px 44px); }
+.photo .shot { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.need { position: absolute; inset: 0.6rem; border: 2px dashed rgb(255 205 0 / 0.75); padding: 0.7rem; font-size: 0.85rem; line-height: 1.4; }
+.need b { display: table; background: var(--gold); color: var(--green-deep); padding: 0.15rem 0.5rem; margin-bottom: 0.4rem; }
+.need span { display: block; overflow-wrap: anywhere; }
+.tile .need span { display: none; }
+@media (min-width: 760px) { .tile .need span { display: block; } }
+
+/* Inside pages */
+.page-title { background: var(--green-deep); color: #fff; }
+.page-title > div { max-width: 1080px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) var(--gutter); }
+.page-title h1 { font-size: clamp(2.2rem, 6.5vw, 3.9rem); letter-spacing: -0.015em; }
+.page-title p { margin-top: 0.8rem; max-width: 60ch; font-size: 1.125rem; color: #d9e8e2; }
+.content { max-width: 1080px; margin: 0 auto; padding: clamp(1.25rem, 3vw, 2rem) var(--gutter) clamp(3rem, 6vw, 5rem); }
+.lead { aspect-ratio: 4 / 3; }
+@media (min-width: 760px) { .lead { aspect-ratio: 21 / 9; } }
+.content section { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
+.content h2 { color: var(--green); font-size: clamp(1.6rem, 4vw, 2.2rem); margin-bottom: 0.85rem; }
+.content h3 { font-size: 1.3rem; }
+.content section > p, .content section > ul { max-width: 66ch; }
+.content p + p, .content p + ul, .content ul + p { margin-top: 0.85rem; }
+.content li + li { margin-top: 0.4rem; }
+.content ul { padding-left: 1.2rem; }
+.row { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.gallery { gap: 0.6rem; }
+
+/* Text still to be supplied */
+.todo { border: 2px dashed #b08d00; background: #fff9dc; padding: 1rem 1.1rem; max-width: 66ch; }
+.todo b { display: block; margin-bottom: 0.2rem; }
+* + .todo { margin-top: 1rem; }
+.todo + h2, .todo + p { margin-top: 1.25rem; }
+.row > .todo { margin-top: 0; max-width: none; }
+
+/* Coaches */
+.coach { display: grid; gap: 1.1rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
+.coach .photo { aspect-ratio: 4 / 5; max-width: 260px; width: 100%; }
+.coach h2 { margin: 0; }
+.role { font-weight: 700; margin-top: 0.25rem; }
+@media (min-width: 680px) { .coach { grid-template-columns: 240px 1fr; gap: 2rem; } }
+
+/* Tables and figures */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--muted); padding-bottom: 0.6rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem 0.7rem 0; border-bottom: 1px solid var(--line); }
+thead th { border-bottom: 3px solid var(--green); }
+.money th:not(:first-child), .money td { text-align: right; padding-right: 0; padding-left: 0.75rem; }
+tbody th { font-weight: 400; }
+tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
+.note { color: var(--muted); font-size: 0.95rem; }
+* + .note { margin-top: 0.85rem; }
+
+.btn { display: inline-block; background: var(--gold); color: var(--green-deep); font-weight: 700; text-decoration: none; padding: 0.85rem 1.3rem; border-radius: 4px; }
+.btn:hover { background: #ffdb4d; }
+.contact-lines { list-style: none; padding: 0 !important; margin-top: 0.6rem; }
+.contact-lines a { display: inline-block; padding: 0.35rem 0; overflow-wrap: anywhere; }
+
+.next { display: block; background: var(--gold); color: var(--green-deep); text-decoration: none; }
+.next span { display: block; max-width: 1080px; margin: 0 auto; padding: 1.5rem var(--gutter); font: 700 clamp(1.3rem, 4vw, 1.8rem)/1.2 var(--head); }
+.next:hover span { text-decoration: underline; }
+.site-foot { background: var(--green-deep); color: #d9e8e2; }
+.site-foot > div { max-width: 1280px; margin: 0 auto; padding: 2rem var(--gutter); display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; justify-content: space-between; }
+.site-foot a { color: #fff; display: inline-block; padding: 0.35rem 0; margin-right: 1.1rem; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Spacing between stacked blocks inside a section */
+* + .row, * + .btn, .scroll + ul { margin-top: 1.25rem; }
+.content section + .lead { margin-top: 2.5rem; }
