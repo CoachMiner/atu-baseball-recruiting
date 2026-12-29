@@ -41,7 +41,7 @@ complex-entrance.jpg        Staircase with a green and gold Athletics wall
 hitting-cages.jpg           Indoor batting cages seen through the netting
 pro-hutchison.jpg           Portrait of Daniel Hutchison
 pro-murray.jpg              Portrait of Simon Murray
-pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2022
+pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2021
 downtown.jpg                Main Street in downtown Russellville
 lake-dardanelle.jpg         Calm water on Lake Dardanelle
 union.jpg                   Ferguson Student Union seen from the plaza
