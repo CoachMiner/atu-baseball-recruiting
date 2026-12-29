@@ -4,22 +4,21 @@ Save each photo in this folder with the exact name below (lowercase, .jpg).
 The "Photo needed" marker on the page is covered automatically once the file is here.
 Aim for about 1600 pixels wide and under 400 KB.
 
-home-pitching.jpg           Home tile: Pitcher in mid-delivery
 home-strength.jpg           Home tile: Players in the weight room
-home-next-level.jpg         Home tile: Former player in a professional uniform
 pro-1.jpg                   Former player 1
 pro-2.jpg                   Former player 2
 pro-3.jpg                   Former player 3
 strength.jpg                Players training in the weight room
-next-level.jpg              Former Wonder Boy playing professionally
 
 ALREADY HERE (sources are on credits.html)
 To replace one, save your photo over it, then remove its credit if it is no longer used.
 
-home-hero.jpg               Arkansas Tech pitcher Bryson Morris throwing at Minute Maid Park in 2014
+home-hero.jpg               Wonder Boys pitcher throwing during the 2026 Fall World Series
 home-coaching-staff.jpg     Home tile: Coaches with players
 home-facilities.jpg         Home tile: Wide view of the field
 home-hitting.jpg            Home tile: Hitter at the plate
+home-pitching.jpg           Home tile: Pitcher in mid-delivery
+home-next-level.jpg         Home tile: Former player in a professional uniform
 home-academics.jpg          Home tile: Arkansas Tech campus
 home-russellville.jpg       Home tile: Lake Dardanelle or downtown Russellville
 home-contact.jpg            Home tile: Team huddle or dugout
@@ -49,8 +48,9 @@ union.jpg                   Ferguson Student Union seen from the plaza
 mount-nebo.jpg              Lake Dardanelle seen from Mount Nebo State Park
 baswell-hall.jpg            Baswell Hall on the Arkansas Tech campus
 facilities.jpg              View of Baswell Field from the dugout rail
-hitting.jpg                 Wonder Boys players sharing a high five
-pitching.jpg                Arkansas Tech pitcher Bryson Morris throwing at Minute Maid Park in 2014
+hitting.jpg                 Wonder Boys hitter at the plate during the 2026 Fall World Series
+pitching.jpg                Wonder Boys pitcher throwing during the 2026 Fall World Series
+next-level.jpg              Wonder Boys alumni and players on the field at Baswell Field
 academics.jpg               Ferguson Student Union on the Arkansas Tech campus
 russellville.jpg            Sunset over Lake Dardanelle from Mount Nebo State Park
 contact.jpg                 Wonder Boys players celebrating in 2019
