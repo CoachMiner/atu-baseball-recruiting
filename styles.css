@@ -45,7 +45,7 @@ a { color: var(--green); text-underline-offset: 0.18em; }
   .nav-wide a { padding: 1.4rem 0; white-space: nowrap; }
 }
 
-@media (max-width: 389px) { .brand { font-size: 1.05rem; gap: 0.5rem; } .brand img { height: 48px; } .menu summary { padding: 0.55rem 0.75rem; } }
+@media (max-width: 479px) { .brand { font-size: 1.1rem; gap: 0.6rem; max-width: calc(100% - 100px); } .brand img { height: 46px; } .menu summary { padding: 0.55rem 0.8rem; } }
 
 /* Photo and headline at the top of every page. Photo sits above the text on phones. */
 .hero { background: var(--green-deep); color: #fff; display: grid; }
