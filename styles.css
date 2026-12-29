@@ -119,7 +119,8 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 .join h2 { font-size: clamp(2rem, 6vw, 3.4rem); }
 .join p { margin-top: 0.6rem; font-size: 1.125rem; }
 .join .actions { margin-top: 1.25rem; }
-section > figure .photo { aspect-ratio: 16 / 9; }
+section > figure .photo { aspect-ratio: 3 / 2; }
+@media (min-width: 700px) { section > figure .photo { aspect-ratio: 16 / 9; } }
 .tiles { list-style: none; padding: 0 var(--gutter) clamp(2.5rem, 6vw, 5rem); max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
 .tiles li:first-child { grid-column: 1 / -1; }
 .tile { display: block; position: relative; color: #fff; text-decoration: none; overflow: hidden; }
@@ -166,6 +167,9 @@ section > figure .photo { aspect-ratio: 16 / 9; }
 * + .todo { margin-top: 1rem; }
 .todo + h2, .todo + p { margin-top: 1.25rem; }
 .row > .todo { margin-top: 0; max-width: none; }
+
+figure + .todo { margin-top: 1.25rem; }
+@media (min-width: 700px) { .gallery:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; gap: 1.1rem; } }
 
 /* Coaches */
 .coach { display: grid; gap: 1.25rem; padding: clamp(1.5rem, 4vw, 2.75rem) 0; border-bottom: 1px solid var(--line); align-items: start; }
