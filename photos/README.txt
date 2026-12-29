@@ -26,6 +26,7 @@ campus-lawn.jpg             Students gathered at tents on the campus lawn
 campus-life.jpg             Football field at sunset
 esports.jpg                 Esports room lit in green
 campus-aerial.jpg           Aerial view of campus with Lake Dardanelle behind it
+team-1920.jpg               Black and white photo of the 1920 football team
 coach-dawson.jpg            Portrait of Dave Dawson
 coach-miner.jpg             Portrait of Pat Miner
 coach-cabranes.jpg          Portrait of Markos Cabranes

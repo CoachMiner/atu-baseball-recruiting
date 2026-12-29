@@ -110,6 +110,32 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 .reel figure { flex: 0 0 min(82vw, 620px); scroll-snap-align: start; }
 .reel .photo { aspect-ratio: 3 / 2; }
 .reel figcaption { font-weight: 600; color: var(--ink); }
+/* Roster map and the Wonder Boys story */
+.map { background: var(--green-deep); color: #fff; }
+.map > div, .story > div { max-width: 1280px; margin: 0 auto; padding: clamp(2.25rem, 6vw, 4.5rem) var(--gutter); }
+.map h2, .story h2 { font-size: clamp(2.4rem, 7vw, 4rem); }
+.map h2, .map .more summary { color: var(--gold); }
+.map h2 + p { margin-top: 0.7rem; max-width: 60ch; font-size: 1.125rem; }
+.map img { display: block; width: 100%; max-width: 960px; height: auto; margin: 1.5rem auto 0; }
+.map .note, .map .note a { color: #c9dcd4; }
+.hometowns { columns: 260px; column-gap: 2rem; margin-top: 0.75rem; }
+.hometowns > div { margin-bottom: 1.4rem; }
+.hometowns li { break-inside: avoid; }
+.hometowns h3 { font-size: 1.6rem; border-bottom: 2px solid var(--gold); padding-bottom: 0.25rem; margin-bottom: 0.4rem; break-after: avoid; }
+.hometowns h3 span { color: var(--gold); }
+.hometowns ul { list-style: none; padding: 0; }
+.story h2 { color: var(--green); margin-bottom: 1.25rem; }
+.story-grid { display: grid; gap: 1.75rem; font-size: 1.125rem; }
+.story .photo { aspect-ratio: 1000 / 692; border-bottom: 6px solid var(--gold); }
+blockquote { margin: 1.25rem 0; padding-left: 1.1rem; border-left: 6px solid var(--gold); }
+blockquote p { font: italic 800 clamp(1.6rem, 4.4vw, 2.1rem)/1.1 var(--head); color: var(--green); }
+blockquote p::before { content: "“"; }
+blockquote p::after { content: "”"; }
+blockquote footer { margin-top: 0.6rem; color: var(--muted); }
+.big { margin: 2.25rem 0 1rem; max-width: 900px; }
+.big p { font-size: clamp(1.9rem, 5.5vw, 3rem); }
+@media (min-width: 860px) { .story-grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+
 .join { background: var(--gold); color: var(--green-deep); }
 .join > div { max-width: 1280px; margin: 0 auto; padding: clamp(2.25rem, 6vw, 4rem) var(--gutter); }
 .join img { display: block; width: auto; height: 340px; margin: 1.75rem auto 0; }
