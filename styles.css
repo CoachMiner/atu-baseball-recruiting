@@ -223,7 +223,7 @@ section > figure .photo { aspect-ratio: 3 / 2; }
 .sbu { max-width: 640px; }
 .sbu td { font: 700 1.35rem/1.3 var(--head); }
 .sbu td:last-child { color: var(--green); }
-@media (min-width: 700px) { .tools { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 700px) { .tools { grid-template-columns: 1fr 1fr; } .tools.three { grid-template-columns: 1fr 1fr 1fr; } }
 .tools h3 { font-size: 1.5rem; margin-bottom: 0.3rem; }
 @media (min-width: 860px) { .arms { grid-template-columns: 1fr 1fr; gap: 2.25rem 2.5rem; } }
 
