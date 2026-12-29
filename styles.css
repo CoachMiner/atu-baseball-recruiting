@@ -75,6 +75,9 @@ a { color: var(--green); text-underline-offset: 0.18em; }
   .hero-home h1 { font-size: clamp(3.6rem, 7vw, 6.4rem); }
 }
 
+.hero.hero-plain { display: block; }
+.hero-plain .hero-text { max-width: 1080px; margin: 0 auto; padding: clamp(1.75rem, 4vw, 3rem) var(--gutter); }
+
 /* Home */
 .tiles-head { max-width: 1280px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) var(--gutter) 1.25rem; }
 .tiles-head h2, .reel-wrap h2 { color: var(--green); font-size: clamp(1.8rem, 5vw, 3rem); letter-spacing: -0.01em; }
@@ -165,11 +168,25 @@ section > figure .photo { aspect-ratio: 16 / 9; }
 .row > .todo { margin-top: 0; max-width: none; }
 
 /* Coaches */
-.coach { display: grid; gap: 1.1rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
-.coach .photo { aspect-ratio: 4 / 5; max-width: 260px; width: 100%; }
-.coach h2 { margin: 0; }
+.coach { display: grid; gap: 1.25rem; padding: clamp(1.5rem, 4vw, 2.75rem) 0; border-bottom: 1px solid var(--line); align-items: start; }
+.coach:first-child { padding-top: 0.5rem; }
+.coach .photo { aspect-ratio: 4 / 5; width: 100%; border-bottom: 6px solid var(--gold); }
+.coach .shot { background-position: 50% 0; }
+.content .coach h2 { margin: 0; font-size: clamp(1.9rem, 5vw, 2.8rem); }
 .role { font-weight: 700; margin-top: 0.25rem; }
-@media (min-width: 680px) { .coach { grid-template-columns: 240px 1fr; gap: 2rem; } }
+.coach .contact-lines { margin-bottom: 0.6rem; }
+.coach p { max-width: 62ch; }
+.role + p { margin-top: 0.6rem; }
+.more { margin-top: 1rem; }
+.more summary { cursor: pointer; font-weight: 700; color: var(--green); padding: 0.5rem 0; }
+.staff { display: grid; gap: 0 1.5rem; }
+.content .staff h2 { font-size: 1.6rem; }
+@media (max-width: 699px) { .staff .coach { grid-template-columns: 116px 1fr; gap: 1rem; padding: 1.25rem 0; } .content .staff h2 { font-size: 1.4rem; } }
+@media (min-width: 700px) {
+  .coach { grid-template-columns: minmax(240px, 340px) 1fr; gap: 2.5rem; }
+  .staff { grid-template-columns: repeat(3, 1fr); padding-top: clamp(1.5rem, 4vw, 2.75rem); }
+  .staff .coach { grid-template-columns: 1fr; gap: 1rem; padding: 0; border: 0; }
+}
 
 /* Tables and figures */
 .scroll { overflow-x: auto; }
