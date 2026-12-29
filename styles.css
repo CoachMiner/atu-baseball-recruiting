@@ -203,6 +203,19 @@ thead th { border-bottom: 3px solid var(--green); }
 .money th:not(:first-child), .money td { text-align: right; padding-right: 0; padding-left: 0.75rem; }
 tbody th { font-weight: 400; }
 tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
+.pros { margin-top: 1.5rem; }
+.pros .yrs { white-space: nowrap; }
+@media (max-width: 599px) {
+  .pros, .pros caption, .pros tbody { display: block; }
+  .pros thead { display: none; }
+  .pros tr { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+  .pros th, .pros td { padding: 0; border: 0; }
+  .pros th + td { font-weight: 700; color: var(--green); }
+  .pros th + td, .pros .yrs { text-align: right; }
+}
+.indy { display: grid; gap: 1.25rem; }
+.indy .pro { margin-top: 0; }
+@media (min-width: 700px) { .indy { grid-template-columns: minmax(240px, 420px) 1fr; gap: 2.5rem; align-items: center; } }
 .note { color: var(--muted); font-size: 0.95rem; }
 * + .note { margin-top: 0.85rem; }
 

@@ -5,8 +5,6 @@ The "Photo needed" marker on the page is covered automatically once the file is 
 Aim for about 1600 pixels wide and under 400 KB.
 
 home-strength.jpg           Home tile: Players in the weight room
-pro-2.jpg                   Former player 2
-pro-3.jpg                   Former player 3
 strength.jpg                Players training in the weight room
 
 ALREADY HERE (sources are on credits.html)
