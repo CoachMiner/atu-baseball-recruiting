@@ -270,16 +270,14 @@ thead th { border-bottom: 3px solid var(--green); font: 700 1.2rem/1.2 var(--hea
 tbody th { font-weight: 400; }
 tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
 .honors { margin-top: 1.25rem; }
-.honors tbody th { font-weight: 700; width: 26%; }
-.honors td:nth-child(2) { width: 16%; color: var(--muted); }
+.honors tbody th { font-weight: 700; width: 34%; }
 .honors b { color: var(--green); }
 .honors .yr th { font: italic 800 1.7rem/1 var(--head); color: var(--green); width: auto; padding: 1.3rem 0 0.4rem; border-bottom: 3px solid var(--gold); }
 @media (max-width: 599px) {
   .honors, .honors tbody { display: block; }
   .honors thead { display: none; }
-  .honors tr { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
-  .honors tbody th, .honors td, .honors td:nth-child(2) { padding: 0; border: 0; width: auto; }
-  .honors td:last-child { grid-column: 1 / -1; }
+  .honors tr { display: grid; gap: 0.15rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+  .honors tbody th, .honors td { padding: 0; border: 0; width: auto; }
   .honors .yr { display: block; padding: 1.1rem 0 0.3rem; border-bottom: 3px solid var(--gold); }
   .honors tbody .yr th { display: block; padding: 0; }
 }
