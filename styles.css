@@ -163,6 +163,13 @@ figcaption { color: var(--muted); font-size: 0.95rem; margin-top: 0.4rem; }
 .site-foot nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
 .site-foot nav a { display: block; text-decoration: none; }
 .site-foot a:hover { color: var(--gold); }
+/* Social icons */
+.social { display: flex; gap: 0.6rem; margin-top: 1rem; }
+.site-foot .social { margin-top: 0; }
+.social a, .site-foot .social a { display: grid; place-items: center; width: 48px; height: 48px; margin: 0; padding: 0; border-radius: 50%; color: var(--green-deep); background: var(--gold); }
+.social a:hover, .site-foot .social a:hover { background: #ffdb4d; color: var(--green-deep); }
+.social svg { width: 22px; height: 22px; }
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* Spacing between stacked blocks inside a section */
