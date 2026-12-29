@@ -39,6 +39,10 @@ training-room.jpg           Training room with treatment tables
 coaches-office.jpg          Coaches’ office with windows facing the field
 complex-entrance.jpg        Staircase with a green and gold Athletics wall
 hitting-cages.jpg           Indoor batting cages seen through the netting
+p-horton.jpg                Portrait of Will Horton
+p-shahan.jpg                Portrait of Grant Shahan
+p-rector.jpg                Portrait of Jack Rector
+p-cafferty.jpg              Portrait of JT Cafferty
 pro-hutchison.jpg           Portrait of Daniel Hutchison
 pro-murray.jpg              Portrait of Simon Murray
 pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2021
