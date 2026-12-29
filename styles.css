@@ -171,6 +171,8 @@ section > figure .photo { aspect-ratio: 3 / 2; }
 figure + .todo { margin-top: 1.25rem; }
 @media (min-width: 700px) { .gallery:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; gap: 1.1rem; } }
 
+.pro { margin: 0.9rem 0 0.3rem; color: var(--green); }
+
 /* Coaches */
 .coach { display: grid; gap: 1.25rem; padding: clamp(1.5rem, 4vw, 2.75rem) 0; border-bottom: 1px solid var(--line); align-items: start; }
 .coach:first-child { padding-top: 0.5rem; }

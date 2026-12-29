@@ -5,7 +5,6 @@ The "Photo needed" marker on the page is covered automatically once the file is 
 Aim for about 1600 pixels wide and under 400 KB.
 
 home-strength.jpg           Home tile: Players in the weight room
-pro-1.jpg                   Former player 1
 pro-2.jpg                   Former player 2
 pro-3.jpg                   Former player 3
 strength.jpg                Players training in the weight room
@@ -42,6 +41,7 @@ training-room.jpg           Training room with treatment tables
 coaches-office.jpg          Coaches’ office with windows facing the field
 complex-entrance.jpg        Staircase with a green and gold Athletics wall
 hitting-cages.jpg           Indoor batting cages seen through the netting
+pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2022
 downtown.jpg                Main Street in downtown Russellville
 lake-dardanelle.jpg         Calm water on Lake Dardanelle
 union.jpg                   Ferguson Student Union seen from the plaza
