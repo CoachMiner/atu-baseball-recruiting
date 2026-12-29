@@ -17,7 +17,7 @@ home-hitting.jpg            Home tile: Hitter at the plate
 home-pitching.jpg           Home tile: Pitcher in mid-delivery
 home-next-level.jpg         Home tile: Former player in a professional uniform
 home-academics.jpg          Home tile: Arkansas Tech campus
-home-russellville.jpg       Lit storefronts in downtown Russellville at night
+home-russellville.jpg       Brick Shinn Building downtown at night with a painted wall ad and a lit shop window
 home-contact.jpg            Home tile: Team huddle or dugout
 union-night.jpg             Crowd outside Ferguson Student Union in the evening
 student-section.jpg         Students cheering in the stands
@@ -47,6 +47,7 @@ p-cafferty.jpg              Portrait of JT Cafferty
 pro-hutchison.jpg           Portrait of Daniel Hutchison
 pro-murray.jpg              Portrait of Simon Murray
 pro-1.jpg                   Pat Miner pitching for the Wonder Boys in 2021
+depot.jpg                   Missouri-Pacific Depot with a red tile roof under a blue sky
 lake-boat.jpg               Boat crossing Lake Dardanelle in golden light
 union.jpg                   Ferguson Student Union seen from the plaza
 lake-sunset.jpg             Sun low over the water at Lake Dardanelle State Park
